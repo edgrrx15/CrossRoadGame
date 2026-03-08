@@ -1,0 +1,673 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ambulance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ambulance.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="buggy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\buggy.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus_school" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus_school.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="convertible" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\convertible.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cycle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cycle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cycle_low" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cycle_low.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="firetruck" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\firetruck.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="formula" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\formula.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="highway" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\highway.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hotdog" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hotdog.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kart" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kart.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="light" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\light.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="light_double" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\light_double.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_convertible" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_convertible.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_cycle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_cycle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_down" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_down.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_fall" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_fall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_kart" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_kart.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_point" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_point.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_walk1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_walk1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="man_walk2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\man_walk2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_action1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_action1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_action2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_action2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_back" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_back.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_cheer1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_cheer1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_cheer2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_cheer2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_climb1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_climb1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_climb2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_climb2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_duck" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_duck.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_fall" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_fall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_hang" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_hang.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_hold1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_hold1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_hold2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_hold2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_hurt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_hurt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_idle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_idle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_jump" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_jump.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_kick" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_kick.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_skid" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_skid.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_slide" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_slide.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_stand" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_stand.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_swim1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_swim1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_swim2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_swim2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_talk" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_talk.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_walk1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_walk1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="player_walk2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\player_walk2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="police" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\police.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="riot" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\riot.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_04" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_04.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_05" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_05.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_06" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_06.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_07" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_07.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_08" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_08.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_09" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_09.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_10.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_17.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_18.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_19.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_20.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_21.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_22.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_23.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_25.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_26.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_27.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_28.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_29.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_30.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_31.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_33" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_33.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_34" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_34.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_35" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_35.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_36" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_36.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_37" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_37.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_38" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_38.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_39" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_39.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_41" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_41.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_42" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_42.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_43" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_43.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_44" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_44.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_45" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_45.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_46" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_46.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_47" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_47.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_48" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_48.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_49" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_49.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_51" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_51.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_52" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_52.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_53" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_53.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_54" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_54.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_55" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_55.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_56" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_56.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_57" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_57.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_59" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_59.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_60" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_60.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_61" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_61.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_62" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_62.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_63" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_63.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_64" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_64.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_65" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_65.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_66" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_66.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_67" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_67.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_68" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_68.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_69" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_69.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_70" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_70.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_71" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_71.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_72" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_72.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_73" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_73.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_74" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_74.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_75" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_75.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_76" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_76.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_77" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_77.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_78" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_78.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_79" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_79.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_80" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_80.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_81" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_81.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_82" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_82.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_83" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_83.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_84" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_84.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_85" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_85.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_86" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_86.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_87" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_87.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_88" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_88.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_89" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_89.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_90" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_90.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_91" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_91.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_92" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_92.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_93" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_93.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_94" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_94.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_95" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_95.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roadTexture_96" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\roadTexture_96.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="rounded_green" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\rounded_green.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="rounded_red" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\rounded_red.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="rounded_yellow" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\rounded_yellow.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="scooter" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\scooter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sedan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sedan.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sedan_blue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sedan_blue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sedan_vintage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sedan_vintage.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sign_blue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sign_blue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sign_red" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sign_red.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sports_convertible" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sports_convertible.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sports_green" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sports_green.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sports_race" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sports_race.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sports_red" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sports_red.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sports_yellow" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sports_yellow.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="station" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\station.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv_closed" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv_closed.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv_green" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv_green.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv_large" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv_large.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv_military" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv_military.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suv_travel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suv_travel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="taxi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\taxi.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="towtruck" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\towtruck.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tractor" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tractor.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="transport" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\transport.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truck" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truck.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truckcabin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truckcabin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truckcabin_vintage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truckcabin_vintage.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truckdark" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truckdark.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truckdelivery" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truckdelivery.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="trucktank" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trucktank.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="trucktank_trailer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trucktank_trailer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="truck_trailer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\truck_trailer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="van" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\van.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="van_flat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\van_flat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="van_large" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\van_large.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="van_small" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\van_small.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="vendor" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\vendor.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="vintage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\vintage.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

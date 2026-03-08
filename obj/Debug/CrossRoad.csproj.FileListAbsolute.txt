@@ -1,0 +1,10 @@
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\bin\Debug\CrossRoad.exe.config
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\bin\Debug\CrossRoad.exe
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\bin\Debug\CrossRoad.pdb
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.Properties.Resources.resources
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.exe
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.pdb
+C:\Users\Admin\source\repos\CrossRoad\CrossRoad\obj\Debug\CrossRoad.Form1.resources

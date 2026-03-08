@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{964A2275-124D-4FDF-B3C5-5EB4BC4E08CF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CrossRoad</RootNamespace>
+    <AssemblyName>CrossRoad</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\highway.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\light_double.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign_red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ambulance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\buggy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bus_school.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\convertible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cycle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cycle_low.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\firetruck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\formula.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hotdog.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\police.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\riot.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rounded_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rounded_red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rounded_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scooter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sedan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sedan_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sedan_vintage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sports_convertible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sports_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sports_race.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sports_red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sports_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\station.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv_closed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv_large.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv_military.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suv_travel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\taxi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\towtruck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tractor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transport.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truck_trailer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truckcabin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truckcabin_vintage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truckdark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truckdelivery.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trucktank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trucktank_trailer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\van.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\van_flat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\van_large.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\van_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vendor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vintage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_convertible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_cycle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_fall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_kart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_point.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_walk1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man_walk2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_08.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_09.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_18.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_19.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_23.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_25.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_26.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_27.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_28.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_31.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_33.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_34.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_35.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_37.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_39.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_41.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_42.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_43.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_44.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_45.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_46.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_47.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_49.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_51.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_52.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_53.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_54.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_55.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_56.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_57.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_58.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_59.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_60.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_61.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_62.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_63.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_65.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_66.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_67.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_68.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_69.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_70.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_71.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_73.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_74.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_75.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_76.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_77.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_78.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_79.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_80.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_81.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_82.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_83.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_84.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_85.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_86.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_87.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_88.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_89.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_90.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_91.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_92.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_93.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_94.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_95.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\roadTexture_96.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_action1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_action2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_cheer1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_cheer2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_climb1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_climb2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_duck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_fall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_hang.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_hold1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_hold2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_hurt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_idle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_jump.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_kick.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_skid.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_slide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_stand.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_swim1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_swim2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_talk.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_walk1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\player_walk2.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
